@@ -1,0 +1,93 @@
+@charset 'UTF-8';
+body{
+    background-color: rgb(197, 195, 195);
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: rgb(95, 29, 177);
+    color: white;
+    height:120px;
+    margin-bottom: -40px;
+}
+h1{
+    padding: 10px;
+    margin: 0px;
+    font-size: x-large;
+}
+main{
+    background-color: white;
+    width: 50vw;
+    margin: auto;
+    padding: 20px;
+    text-align: justify;
+}
+h2{
+    text-align: center;
+    border-bottom: 1px solid rgb(95, 29, 177);
+    width: 150px;
+    margin: auto;
+    text-transform: uppercase;
+}
+hr{
+    margin: 0px;
+}
+h3{
+    font-size: 30px;
+}
+input{
+    width: 350px;
+    border-left: 1px;
+    border-right: 1px;
+    border-top:1px;
+    display: block;
+    margin: 5px;
+}
+label{
+    display: block;
+    margin: 10px;
+    font-size: 20px;
+}
+textarea{
+    width: 540px;
+    height: 64px;
+}
+label.opt,input.opt{
+    display: inline;
+    margin: 0px;
+    font-size: 15px;
+}
+input.opt{
+    width: 20px;
+}
+.space_options{
+    display: block;
+}
+.options_box{
+    display: inline-block;
+}
+#bt_cad{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    margin: 25px;
+    background-color:rgb(95, 29, 177);
+    color: white;
+    text-transform: uppercase;
+}
+footer{
+    background-color:rgb(95, 29, 177);
+    color: white;
+}
+footer > h3{
+    font-size: medium;
+    margin: 0px;
+    padding: 15px;
+}
+footer > h3 >  a{
+    color: white;
+}
+footer > h4{
+    padding: 10px;
+    margin: 0px;
+}

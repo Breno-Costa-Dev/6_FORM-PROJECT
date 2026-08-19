@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda de Carros</title>
+</head>
+<body>
+    <header>
+        <h1>Cadastre seu veiculo para vender mais rápido</h1>
+    </header>
+    <main>
+            <h2>formuário</h2>
+            <hr>
+        <h3>Venda fácil seu carro!</h3>
+
+        <form action="carro.php" method="get">
+
+            
+                <legend>Descreva as características e marque os opcionais que ele possue</legend>
+
+                <label for="titulo">Título do anúncio:</label>
+                <input type="text" name="titulo" placeholder="Um título para anunciar seu carro" required>
+
+                <label for="price">Preço:</label>
+                <input type="text" name="price" placeholder="Defina o preço" required>
+
+                <label for="description">Descrição:</label>
+                <textarea name="description" placeholder="Aqui você coloca detalhes do vículo, por exemplo se ele tem algum arranhão ou manchas" required></textarea>
+
+                <label for="marca">Marca:</label>
+                <input type="text" name="marca" list="marca_car" required>
+
+                <datalist id="marca_car">
+                    <option value="Fiat"></option>
+                    <option value="Chevrolet"></option>
+                    <option value="BYD"></option>
+                    <option value="Jeep"></option>
+                    <option value="Toyota"></option>
+                    <option value="Hyundai"></option>
+                    <option value="Caos Chery"></option>
+                </datalist>
+
+                <label for="model">Modelo:</label>
+                <input type="text" name="model" list="model_car" required>
+
+                <datalist id="model_car">
+                    <option value="Mobi"></option>
+                    <option value="Corolla"></option>
+                    <option value="Dolphin"></option>
+                    <option value="Renegade"></option>
+                    <option value="HB20"></option>
+                    <option value="Tiggo 8 pro"></option>
+                    <option value="Polo Tracker"></option>
+                </datalist>
+
+                <label for="kilom">Kilometragem:</label>
+                <input type="number" name="kilom" required>
+
+                <label for="date">Data da compra:</label>
+                <input type="date" name="date" required>
+
+              <label for="options">Opcionais:</label>
+
+              <div class="options_box">
+                    <span class="space_options">
+                        <input type="checkbox" name="options" value="airbag" class="opt">
+                        <label for="airbag" class="opt">Airbag</label>
+                    </span>
+                    <span class="space_options">
+                        <input type="checkbox" name="options" value="alarme" class="opt">
+                        <label for="alarme" class="opt">Alarme</label>
+                    </span>
+                    <span class="space_options">
+                        <input type="checkbox" name="options" value="ar_condicionado" class="opt">
+                        <label for="ar_condicionado" class="opt">Ar Condicionado</label>
+                    </span>
+                    <span class="space_options">
+                        <input type="checkbox" name="options" value="camera" class="opt">
+                        <label for="camera" class="opt">Câmera</label>
+                    </span>
+               </div>
+               <div class="options_box">
+                     <span class="space_options">
+                       <input type="checkbox" name="options" value="assis_p" class="opt">
+                       <label for="assis_p" class="opt">Assistente de Pista</label>
+                </span>
+                <span class="space_options">
+                    <input type="checkbox" name="options" value="partida_k" class="opt">
+                    <label for="partida_k" class="opt">Partida Keyless</label>
+                </span><span class="space_options">
+                    <input type="checkbox" name="options" value="inte_cell" class="opt">
+                    <label for="inte_cell" class="opt">Integração com celular</label>
+                </span>
+                <span class="space_options">
+                    <input type="checkbox" name="options" id="banco_c" class="opt">
+                    <label for="banco_c" class="opt">Banco de Couro</label>
+                </span>
+               </div>
+
+               <label for="picture_car">Foto do Carro:</label>
+               <input type="file" name="picture_car" required>
+
+               <input type="submit" value="Cadastrar" id="bt_cad">
+        </form>
+    </main>
+    <footer>
+        <h3>Atividade Proposta no <a href="https://www.udemy.com/course/formacao-front-end-html-css-javascript-react-e/?couponCode=CP260817G1" target="_blank">Curso Formação Front-end</a> pelo Professor <a href="https://www.udemy.com/user/matheus-battisti/" target="_blank">Matheus Battisti.</a></h3>
+        <h4>feito por min sem qualquer cópia de algum elemento do projeto original e sem correções após as aulas</h4>
+    </footer>
+    
+</body>
+</html>
